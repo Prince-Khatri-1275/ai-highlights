@@ -1,0 +1,22 @@
+ai-highlights/
+├─ backend/
+│  ├─ Dockerfile
+│  ├─ app.py
+│  ├─ celery_worker.py
+│  └─ requirements.txt
+├─ frontend/
+│  ├─ Dockerfile
+│  ├─ package.json
+│  ├─ public/index.html
+│  └─ src/
+│     ├─ index.js
+│     └─ App.js
+├─ ml/
+│  └─ README.md
+├─ infra/
+│  └─ docker-compose.yml
+├─ scripts/
+│  └─ run_local.sh
+├─ .env.example
+├─ README.md
+└─ .gitignore

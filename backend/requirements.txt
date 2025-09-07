@@ -1,0 +1,8 @@
+Flask>=2.2
+Flask-SQLAlchemy
+boto3
+psycopg2-binary
+celery
+redis
+PyJWT
+werkzeug
